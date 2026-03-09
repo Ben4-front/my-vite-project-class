@@ -1,7 +1,7 @@
+Ссылка на проект: https://github.com/Ben4-front/my-vite-project-class
+[![Build and Deploy](https://github.com/Ben4-front/my-vite-project-class/actions/workflows/web.yml/badge.svg)](https://github.com/Ben4-front/my-vite-project-class/actions/workflows/web.yml)
 Страница интернет-магазина
-Ссылка на проект: https://github.com/Ben4-front/my-vite-project-func
-[![Build and Deploy](https://github.com/Ben4-front/my-vite-project-func/actions/workflows/web.yml/badge.svg)](https://github.com/Ben4-front/my-vite-project-func/actions/workflows/web.yml)
-Необходимо создать React-компонент ShopItemFunc (функциональный компонент), с помощью которого мы могли бы реализовывать представление информации о товарах из нашего каталога на сайте в таком виде (компонент обведён пунктирной линией): Внешний вид страницы после реализации компонента
+Необходимо создать React-компонент ShopItemClass (class-based компонент), с помощью которого мы могли бы реализовывать представление информации о товарах из нашего каталога на сайте в таком виде (компонент обведён пунктирной линией): Внешний вид страницы после реализации компонента
 
 Пример использования
 const item = {
@@ -22,7 +22,7 @@ return (
       <div className='highlight-overlay'></div>
     </div>
     <div className="window">
-      <ShopItemFunc item={item} />
+      <ShopItemClass item={item} />
     </div>
   </div>
 )
@@ -68,14 +68,14 @@ my-vite-project/
 │   ├── App.jsx
 │   ├── App.css
 │   └── components/
-│       └── ShopItemFunc.jsx
+│       └── ShopItemClass.jsx
 └── node_modules/
 Чек-лист самопроверки
 1. Структура проекта
  В проекте используется Vite для сборки React-приложения.
- В папке src/components/ лежит файл ShopItemFunc.jsx.
+ В папке src/components/ лежит файл ShopItemClass.jsx.
  Все стили проекта находятся в файле src/App.css.
-2. Компонент ShopItemFunc
+1. Компонент ShopItemClass
  Компонент принимает один проп item — объект с полями:
 
 brand (строка) — название производителя товара
@@ -108,3 +108,7 @@ descriptionFull — в <div className="description">
  Приложение успешно запускается командой npm run dev или yarn dev.
  В браузере отображается компонент с данными товара согласно макету.
  В коде отсутствуют синтаксические ошибки и предупреждения.
+5. Особенности классового компонента
+ Компонент ShopItemClass реализован как классовый компонент, а не функциональный (class вместо function).
+ Компонент наследуется от React.Component (или Component, если используется деструктуризация импорта).
+ Компонент содержит обязательный метод render(), внутри которого возвращается JSX-разметка.
